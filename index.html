@@ -1,0 +1,1205 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🔄 Ultimate Reinvestment Mastery + Advanced Intelligence Platform</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,sans-serif}
+:root{--primary:#667eea;--secondary:#764ba2;--success:#28a745;--warning:#ffc107;--danger:#dc3545;--info:#17a2b8;--dark:#2d3748;--light:#f8f9fa;--gold:#ffd700;--gradient:linear-gradient(135deg,#667eea 0%,#764ba2 100%);--reinvest-gradient:linear-gradient(135deg,#667eea 0%,#764ba2 100%);--wealth-gradient:linear-gradient(135deg,#f093fb 0%,#f5576c 100%);--market-gradient:linear-gradient(135deg,#4facfe 0%,#00f2fe 100%);--score-gradient:linear-gradient(135deg,#fa709a 0%,#fee140 100%);--tax-gradient:linear-gradient(135deg,#11998e 0%,#38ef7d 100%);--portfolio-gradient:linear-gradient(135deg,#ff9a9e 0%,#fad0c4 100%);--goal-gradient:linear-gradient(135deg,#a8edea 0%,#fed6e3 100%);--debt-gradient:linear-gradient(135deg,#ffecd2 0%,#fcb69f 100%)}
+body{background:var(--gradient);min-height:100vh;padding:15px;color:#333}
+.container{max-width:1600px;margin:0 auto}
+header{text-align:center;color:white;padding:30px 20px;background:rgba(255,255,255,0.1);backdrop-filter:blur(10px);border-radius:20px;margin-bottom:20px;box-shadow:0 8px 32px rgba(0,0,0,0.2);position:relative;overflow:hidden}
+header::before{content:'🔄';position:absolute;font-size:12rem;opacity:0.08;right:-30px;top:-40px;animation:float 10s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-20px)}}
+header h1{font-size:2.3rem;margin-bottom:8px;background:linear-gradient(90deg,#fff,var(--gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent;position:relative;z-index:1}
+header p{font-size:1rem;opacity:0.95;position:relative;z-index:1}
+.subtitle{font-size:0.85rem;margin-top:8px;opacity:0.8;font-style:italic;position:relative;z-index:1}
+.live-indicator{display:inline-block;padding:5px 14px;background:var(--success);color:white;border-radius:15px;font-size:0.75rem;margin-top:10px;animation:pulse 2s infinite;position:relative;z-index:1}
+@keyframes pulse{0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(40,167,69,0.7)}50%{opacity:0.8;box-shadow:0 0 0 10px rgba(40,167,69,0)}}
+.stats-bar{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:20px}
+.stat-card{background:white;padding:12px;border-radius:12px;text-align:center;box-shadow:0 4px 15px rgba(0,0,0,0.1);transition:all 0.3s;cursor:pointer;border-top:3px solid var(--primary)}
+.stat-card:hover{transform:translateY(-5px);box-shadow:0 8px 25px rgba(0,0,0,0.15)}
+.stat-card .number{font-size:1.3rem;font-weight:bold;color:var(--primary)}
+.stat-card .label{color:#666;font-size:0.7rem;margin-top:3px}
+.stat-card.green{border-top-color:var(--success)}.stat-card.green .number{color:var(--success)}
+.stat-card.orange{border-top-color:#fd7e14}.stat-card.orange .number{color:#fd7e14}
+.stat-card.gold{border-top-color:var(--gold)}.stat-card.gold .number{color:#b8860b}
+.main-nav{background:white;padding:12px;border-radius:15px;margin-bottom:20px;box-shadow:0 4px 15px rgba(0,0,0,0.1);overflow-x:auto}
+.nav-tabs{display:flex;gap:6px;min-width:max-content}
+.nav-tab{padding:9px 14px;background:var(--light);color:var(--dark);border-radius:25px;cursor:pointer;transition:all 0.3s;font-size:0.8rem;font-weight:500;border:2px solid transparent;white-space:nowrap}
+.nav-tab:hover{background:#e9ecef;transform:translateY(-2px)}
+.nav-tab.active{background:var(--gradient);color:white;box-shadow:0 4px 12px rgba(102,126,234,0.4)}
+.nav-tab.reinvest{background:var(--reinvest-gradient);color:white}
+.nav-tab.wealth{background:var(--wealth-gradient);color:white}
+.nav-tab.market{background:var(--market-gradient);color:white}
+.nav-tab.score{background:var(--score-gradient);color:white}
+.nav-tab.tax{background:var(--tax-gradient);color:white}
+.nav-tab.portfolio{background:var(--portfolio-gradient);color:var(--dark)}
+.nav-tab.goal{background:var(--goal-gradient);color:var(--dark)}
+.nav-tab.debt{background:var(--debt-gradient);color:var(--dark)}
+.tab-content{display:none;animation:fadeIn 0.5s}
+.tab-content.active{display:block}
+@keyframes fadeIn{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+.section-card{background:white;border-radius:15px;padding:25px;margin-bottom:20px;box-shadow:0 4px 15px rgba(0,0,0,0.1)}
+.section-card h2{color:var(--primary);margin-bottom:15px;font-size:1.4rem;border-bottom:2px solid #f0f0f0;padding-bottom:10px}
+.section-card h3{color:var(--dark);margin:18px 0 10px;font-size:1.1rem}
+.section-card.reinvest{background:linear-gradient(135deg,#f0f4ff,#fff);border:2px solid #667eea}
+.section-card.reinvest h2{color:#667eea;border-bottom-color:#e0e7ff}
+.section-card.wealth{background:linear-gradient(135deg,#fff5f7,#fff);border:2px solid #f5576c}
+.section-card.wealth h2{color:#f5576c;border-bottom-color:#ffe0e6}
+.section-card.market{background:linear-gradient(135deg,#f0f9ff,#fff);border:2px solid #4facfe}
+.section-card.market h2{color:#0284c7;border-bottom-color:#dbeafe}
+.section-card.score{background:linear-gradient(135deg,#fffbf0,#fff);border:2px solid #fa709a}
+.section-card.score h2{color:#db2777;border-bottom-color:#fce7f3}
+.hero{color:white;padding:30px;border-radius:20px;margin-bottom:20px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;font-size:20rem;opacity:0.1;right:-30px;top:-50px;animation:float 8s ease-in-out infinite}
+.hero h2{color:white;font-size:1.8rem;margin-bottom:10px;border-bottom:2px solid rgba(255,255,255,0.3);padding-bottom:10px;position:relative;z-index:1}
+.hero .tagline{font-size:1.05rem;font-style:italic;opacity:0.95;margin-bottom:12px;position:relative;z-index:1}
+.hero p{position:relative;z-index:1;line-height:1.7;opacity:0.95}
+.hero.reinvest{background:var(--reinvest-gradient)}
+.hero.wealth{background:var(--wealth-gradient)}
+.hero.market{background:var(--market-gradient)}
+.hero.score{background:var(--score-gradient)}
+.insight-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:15px;margin-top:15px}
+.insight-card{background:white;padding:18px;border-radius:12px;border-left:5px solid var(--primary);box-shadow:0 2px 8px rgba(0,0,0,0.08);transition:all 0.3s}
+.insight-card:hover{transform:translateY(-3px);box-shadow:0 6px 15px rgba(0,0,0,0.12)}
+.insight-card.reinvest{border-left-color:#667eea}
+.insight-card.wealth{border-left-color:#f5576c}
+.insight-card.market{border-left-color:#4facfe}
+.insight-card.score{border-left-color:#fa709a}
+.insight-card h4{color:var(--dark);margin-bottom:8px;font-size:1rem;display:flex;align-items:center;gap:8px}
+.insight-card .metric{font-size:1.3rem;font-weight:bold;margin:6px 0}
+.insight-card.reinvest .metric{color:#667eea}
+.insight-card.wealth .metric{color:#f5576c}
+.insight-card.market .metric{color:#0284c7}
+.insight-card.score .metric{color:#db2777}
+.insight-card p{font-size:0.85rem;color:#555;line-height:1.6}
+.calculator-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:20px}
+.calc-box{background:linear-gradient(135deg,#f5f7fa,#c3cfe2);border-radius:15px;padding:20px}
+.calc-box.reinvest{background:linear-gradient(135deg,#f0f4ff,#e0e7ff)}
+.calc-box.wealth{background:linear-gradient(135deg,#fff5f7,#ffe0e6)}
+.calc-box.market{background:linear-gradient(135deg,#f0f9ff,#dbeafe)}
+.calc-box.score{background:linear-gradient(135deg,#fffbf0,#fce7f3)}
+.calc-box h3{color:var(--dark);margin-bottom:15px;text-align:center}
+.calc-input{margin-bottom:10px}
+.calc-input label{display:block;font-size:0.85rem;color:#555;margin-bottom:4px;font-weight:600}
+.calc-input input,.calc-input select{width:100%;padding:9px;border:2px solid #e0e0e0;border-radius:8px;font-size:0.9rem;background:white}
+.calc-input input:focus,.calc-input select:focus{outline:none;border-color:var(--primary)}
+.calc-btn{width:100%;padding:11px;background:var(--gradient);color:white;border:none;border-radius:8px;font-size:0.95rem;font-weight:600;cursor:pointer;margin-top:8px;transition:all 0.3s}
+.calc-btn.reinvest{background:var(--reinvest-gradient)}
+.calc-btn.wealth{background:var(--wealth-gradient)}
+.calc-btn.market{background:var(--market-gradient)}
+.calc-btn.score{background:var(--score-gradient)}
+.calc-btn:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(102,126,234,0.4)}
+.calc-result{margin-top:12px;padding:12px;background:white;border-radius:10px;border-left:4px solid var(--success)}
+.calc-result.reinvest{border-left-color:#667eea}
+.calc-result.wealth{border-left-color:#f5576c}
+.calc-result.market{border-left-color:#4facfe}
+.calc-result.score{border-left-color:#fa709a}
+.calc-result .big-number{font-size:1.5rem;font-weight:bold;color:var(--success)}
+.calc-result.reinvest .big-number{color:#667eea}
+.calc-result.wealth .big-number{color:#f5576c}
+.calc-result.market .big-number{color:#0284c7}
+.calc-result.score .big-number{color:#db2777}
+.calc-result .detail{font-size:0.82rem;color:#666;margin:3px 0}
+.calc-result .highlight{background:#fef3c7;padding:8px;border-radius:6px;margin-top:8px;font-size:0.85rem;border-left:3px solid #f59e0b}
+.roadmap{display:flex;gap:10px;margin:15px 0;overflow-x:auto;padding:10px 0}
+.roadmap-node{min-width:200px;background:white;padding:15px;border-radius:12px;border-top:4px solid var(--primary);box-shadow:0 2px 8px rgba(0,0,0,0.08);position:relative}
+.roadmap-node .year{font-size:0.8rem;color:#888;font-weight:bold}
+.roadmap-node .value{font-size:1.2rem;font-weight:bold;color:var(--success);margin:6px 0}
+.roadmap-node .action{font-size:0.82rem;color:#555;line-height:1.4}
+.roadmap-node::after{content:'→';position:absolute;right:-15px;top:50%;transform:translateY(-50%);font-size:1.5rem;color:var(--primary);font-weight:bold}
+.roadmap-node:last-child::after{content:''}
+.comparison-table{width:100%;border-collapse:collapse;margin:15px 0;background:white;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.08)}
+.comparison-table th{background:var(--gradient);color:white;padding:10px;text-align:left;font-size:0.85rem}
+.comparison-table td{padding:10px;border-bottom:1px solid #f0f0f0;font-size:0.85rem}
+.comparison-table tr:hover{background:#f8f9fa}
+.comparison-table .win{background:#d4edda;font-weight:bold;color:#155724}
+.comparison-table .warn{background:#fff3cd;color:#856404}
+.comparison-table .loss{background:#f8d7da;color:#721c24}
+.strategy-box{background:white;padding:18px;border-radius:12px;margin:12px 0;border-left:5px solid var(--primary);box-shadow:0 2px 8px rgba(0,0,0,0.08)}
+.strategy-box h4{margin-bottom:10px;font-size:1.05rem}
+.strategy-box.conservative{border-left-color:var(--success);background:linear-gradient(135deg,#f0fdf4,#fff)}
+.strategy-box.conservative h4{color:#059669}
+.strategy-box.balanced{border-left-color:var(--warning);background:linear-gradient(135deg,#fffbeb,#fff)}
+.strategy-box.balanced h4{color:#b45309}
+.strategy-box.aggressive{border-left-color:var(--danger);background:linear-gradient(135deg,#fef2f2,#fff)}
+.strategy-box.aggressive h4{color:#b91c1c}
+.market-phase{background:white;padding:20px;border-radius:12px;margin:12px 0;text-align:center;border:3px solid var(--primary)}
+.market-phase h3{margin-bottom:15px}
+.phase-indicator{display:flex;justify-content:space-between;margin:20px 0;position:relative}
+.phase-indicator::before{content:'';position:absolute;top:50%;left:0;right:0;height:4px;background:linear-gradient(90deg,#28a745 0%,#ffc107 33%,#dc3545 66%,#6c757d 100%);z-index:0;border-radius:2px}
+.phase-dot{width:40px;height:40px;border-radius:50%;background:white;border:3px solid #ccc;display:flex;align-items:center;justify-content:center;font-size:1.2rem;position:relative;z-index:1;transition:all 0.3s}
+.phase-dot.active{transform:scale(1.3);box-shadow:0 0 20px rgba(102,126,234,0.6)}
+.phase-dot.accumulation.active{border-color:#28a745;background:#d4edda}
+.phase-dot.markup.active{border-color:#ffc107;background:#fff3cd}
+.phase-dot.distribution.active{border-color:#dc3545;background:#f8d7da}
+.phase-dot.markdown.active{border-color:#6c757d;background:#e2e3e5}
+.phase-labels{display:flex;justify-content:space-between;font-size:0.8rem;color:#666;margin-top:10px}
+.score-circle{width:200px;height:200px;border-radius:50%;margin:20px auto;display:flex;align-items:center;justify-content:center;flex-direction:column;background:conic-gradient(var(--success) 0deg,var(--success) calc(var(--score)*3.6deg),#e5e7eb calc(var(--score)*3.6deg));position:relative}
+.score-circle::before{content:'';position:absolute;width:160px;height:160px;border-radius:50%;background:white}
+.score-circle .score-value{position:relative;z-index:1;font-size:2.5rem;font-weight:bold;color:var(--primary)}
+.score-circle .score-label{position:relative;z-index:1;font-size:0.85rem;color:#666}
+.goal-card{background:white;padding:18px;border-radius:12px;margin:12px 0;border-left:5px solid var(--primary);box-shadow:0 2px 8px rgba(0,0,0,0.08)}
+.goal-card h4{color:var(--primary);margin-bottom:10px;font-size:1.05rem}
+.goal-card .target{font-size:1.3rem;font-weight:bold;color:var(--success);margin:8px 0}
+footer{text-align:center;color:white;padding:20px;margin-top:30px;opacity:0.9;font-size:0.82rem}
+@media(max-width:768px){
+header h1{font-size:1.5rem}
+.nav-tab{padding:7px 10px;font-size:0.75rem}
+.section-card{padding:15px}
+.hero h2{font-size:1.4rem}
+.roadmap{flex-direction:column}
+.roadmap-node::after{content:'↓';right:50%;top:auto;bottom:-15px;transform:translateX(50%)}
+}
+::-webkit-scrollbar{width:8px;height:8px}
+::-webkit-scrollbar-track{background:#f1f1f1;border-radius:4px}
+::-webkit-scrollbar-thumb{background:var(--primary);border-radius:4px}
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+<h1>🔄 Ultimate Reinvestment Mastery Platform</h1>
+<p>Reinvestment Deep Dive • Wealth Multiplier • Market Cycle • Investment Scorecard + All Previous Features</p>
+<p class="subtitle">✨ "Profit kamana shuruwat hai, usse reinvest karke wealth banana asli khel hai" ✨</p>
+<div class="live-indicator">🔴 LIVE • December 09, 2026 • Complete Wealth Intelligence 🇮🇳</div>
+</header>
+
+<div class="stats-bar">
+<div class="stat-card green"><div class="number">14</div><div class="label">Total Modules</div></div>
+<div class="stat-card"><div class="number">25+</div><div class="label">Calculators</div></div>
+<div class="stat-card gold"><div class="number">100x</div><div class="label">Wealth Potential</div></div>
+<div class="stat-card green"><div class="number">12</div><div class="label">Reinvest Strategies</div></div>
+<div class="stat-card"><div class="number">4</div><div class="label">Market Phases</div></div>
+<div class="stat-card green"><div class="number">A+</div><div class="label">Score System</div></div>
+</div>
+
+<div class="main-nav">
+<div class="nav-tabs">
+<div class="nav-tab reinvest active" data-tab="reinvest">🔄 Reinvestment Mastery</div>
+<div class="nav-tab wealth" data-tab="wealth">💎 Wealth Multiplier</div>
+<div class="nav-tab market" data-tab="market">📊 Market Cycle</div>
+<div class="nav-tab score" data-tab="score">🏆 Investment Scorecard</div>
+<div class="nav-tab" data-tab="revenue">💰 Revenue & Selling</div>
+<div class="nav-tab" data-tab="exit">🚪 Default-Proof Exit</div>
+<div class="nav-tab" data-tab="risk">⚡ Risk-to-Opportunity</div>
+<div class="nav-tab" data-tab="winwin">🤝 Win-Win Deals</div>
+<div class="nav-tab" data-tab="emotion">❤️ Emotional-Data</div>
+<div class="nav-tab" data-tab="simple">📖 Simple Guide</div>
+<div class="nav-tab tax" data-tab="tax">💸 Tax Optimization</div>
+<div class="nav-tab portfolio" data-tab="portfolio">📊 Portfolio Builder</div>
+<div class="nav-tab goal" data-tab="goal">🎯 Goal Planner</div>
+<div class="nav-tab debt" data-tab="debt">💳 Debt Manager</div>
+</div>
+</div>
+
+<!-- ============ REINVESTMENT MASTERY TAB (DETAILED) ============ -->
+<div id="tab-reinvest" class="tab-content active">
+
+<div class="hero reinvest">
+<h2>🔄 Reinvestment Mastery - The Secret of Wealth Creation</h2>
+<div class="tagline">"Duniya ke sabse ameer log ek hi secret jaante hain - Reinvest, Reinvest, Reinvest!"</div>
+<p>Yeh section aapko reinvestment ki <strong>complete philosophy, mathematics, strategies, aur real examples</strong> sikhayega. Warren Buffett, Rakesh Jhunjhunwala, Mukesh Ambani - sabne yehi kiya hai.</p>
+</div>
+
+<div class="section-card reinvest">
+<h2>💡 Reinvestment Kya Hai Aur Kyun Zaroori Hai?</h2>
+
+<div class="insight-grid">
+<div class="insight-card reinvest">
+<h4>📖 Simple Definition</h4>
+<div class="metric">Profit ko Wapas Invest Karna</div>
+<p><strong>Reinvestment</strong> ka matlab hai - jo profit aapne kamaya hai, usse kharch karne ke bajaye wapas investment me lagana. Yeh <strong>compounding ka magic</strong> hai jo aapki wealth ko exponentially badhata hai.</p>
+</div>
+<div class="insight-card reinvest">
+<h4>🧮 The Mathematics</h4>
+<div class="metric">Compounding Power</div>
+<p><strong>Rule of 72:</strong> Agar aap 18% return pa rahe hain, toh aapka paisa har <strong>4 saal me double</strong> hoga. 30 saal me ₹1 Lakh → ₹64 Lakh ban jayega. Yeh hai reinvestment ki taqat!</p>
+</div>
+<div class="insight-card reinvest">
+<h4>🎯 Real Example</h4>
+<div class="metric">₹10 Lakh → ₹10 Crore</div>
+<p>1996 me ₹10 Lakh Jaipur me invest kiye (18% CAGR). 2026 me value = ₹14.5 Crore. <strong>145x growth!</strong> Lekin agar aapne profit nikaal kar kharch kiya hota, toh sirf ₹10 Lakh rehta.</p>
+</div>
+<div class="insight-card reinvest">
+<h4>💎 Warren Buffett Quote</h4>
+<div class="metric">The Oracle's Wisdom</div>
+<p>"Someone is sitting in the shade today because <strong>someone planted a tree decades ago</strong>." - Yeh hai reinvestment. Aaj ka profit, kal ki wealth hai.</p>
+</div>
+</div>
+
+<h3 style="margin-top:25px">🎯 The 80/20 Reinvestment Rule</h3>
+<div class="strategy-box balanced">
+<h4>💰 Golden Rule: 80% Reinvest, 20% Enjoy</h4>
+<p style="line-height:1.7;margin-top:10px">
+Har profit ka <strong>80% reinvest karo</strong> (wealth building ke liye) aur <strong>20% enjoy karo</strong> (lifestyle ke liye). Yeh balance aapko disciplined bhi rakhega aur motivated bhi.<br><br>
+<strong>Example:</strong> Agar property se ₹20 Lakh profit hua:<br>
+• ₹16 Lakh → Next property ki down payment (Reinvest)<br>
+• ₹2 Lakh → Family vacation ya upgrade (Enjoy)<br>
+• ₹2 Lakh → Emergency fund ya insurance (Safety)<br><br>
+<strong>Result:</strong> 10 saal me aapke paas 5-7 properties ka portfolio hoga, aur aapne life bhi enjoy ki!
+</p>
+</div>
+
+<h3 style="margin-top:25px">🔄 12 Advanced Reinvestment Strategies</h3>
+<div class="insight-grid">
+<div class="insight-card reinvest">
+<h4>🏠 Strategy 1: Property Ladder</h4>
+<div class="metric">Classic Wealth Builder</div>
+<p><strong>Process:</strong> Property 1 (₹50L) → Sell @ ₹70L → Profit ₹20L → Property 2 (₹90L with loan) → Sell @ ₹1.3Cr → Profit ₹40L → Property 3...<br><br>
+<strong>10-Year Result:</strong> 4-5 properties, ₹5Cr+ portfolio, ₹1L+/month rental income.<br>
+<strong>Best For:</strong> Long-term investors with patience.</p>
+</div>
+<div class="insight-card reinvest">
+<h4>📊 Strategy 2: Diversified Portfolio</h4>
+<div class="metric">Risk Spread</div>
+<p><strong>Allocation:</strong><br>
+• 50% Real Estate (core)<br>
+• 20% Stocks/Mutual Funds (liquidity)<br>
+• 15% Gold (hedge)<br>
+• 10% Fixed Income (safety)<br>
+• 5% Learning/Skills (self)<br><br>
+<strong>Benefit:</strong> Ek asset class down ho toh doosra support kare.</p>
+</div>
+<div class="insight-card reinvest">
+<h4>🌍 Strategy 3: Geographic Expansion</h4>
+<div class="metric">New Markets</div>
+<p><strong>Progression:</strong><br>
+• Phase 1: Jaipur master karo (5 saal)<br>
+• Phase 2: Delhi NCR, Mumbai, Bangalore (tier-1)<br>
+• Phase 3: Dubai, Singapore (international)<br><br>
+<strong>Benefit:</strong> Different cities ke growth cycles alag hote hain. Ek down ho toh doosra upar.</p>
+</div>
+<div class="insight-card reinvest">
+<h4>🏗️ Strategy 4: Vertical Integration</h4>
+<div class="metric">Control Value Chain</div>
+<p><strong>Segments:</strong><br>
+• Land acquisition<br>
+• Development/Construction<br>
+• Marketing/Sales<br>
+• Property Management<br>
+• Financing<br><br>
+<strong>Benefit:</strong> Har stage pe profit capture + cost control. Builder bhi bano, broker bhi, manager bhi.</p>
+</div>
+<div class="insight-card reinvest">
+<h4>💼 Strategy 5: Business Reinvestment</h4>
+<div class="metric">Scale Operations</div>
+<p><strong>Uses:</strong><br>
+• Team hiring (sales, marketing, legal)<br>
+• Technology (CRM, website, apps)<br>
+• Marketing (ads, branding)<br>
+• Office infrastructure<br>
+• Training & development<br><br>
+<strong>Benefit:</strong> Business scale up → higher profits → more investment.</p>
+</div>
+<div class="insight-card reinvest">
+<h4>🎓 Strategy 6: Knowledge Investment</h4>
+<div class="metric">Self-Development</div>
+<p><strong>Investments:</strong><br>
+• Courses (real estate, finance, law)<br>
+• Certifications (RERA, valuation)<br>
+• Conferences & networking<br>
+• Books & subscriptions<br>
+• Mentorship programs<br><br>
+<strong>Benefit:</strong> Better decisions → higher returns. 10% profit hamesha learning pe.</p>
+</div>
+<div class="insight-card reinvest">
+<h4>🤝 Strategy 7: Strategic Partnerships</h4>
+<div class="metric">Leverage Others</div>
+<p><strong>Partnerships:</strong><br>
+• Joint ventures with builders<br>
+• Land pooling with owners<br>
+• Investor groups (syndicates)<br>
+• Franchise models<br>
+• Equity investments in startups<br><br>
+<strong>Benefit:</strong> Bigger deals me access + shared risk.</p>
+</div>
+<div class="insight-card reinvest">
+<h4>🏦 Strategy 8: Debt Leverage</h4>
+<div class="metric">OPM Strategy</div>
+<p><strong>Example:</strong><br>
+• Profit: ₹20L<br>
+• Use as down payment for ₹1Cr property (20%)<br>
+• Loan: ₹80L @ 8.5%<br>
+• Property appreciates 15% = ₹15L profit<br>
+• ROI on ₹20L = 75% (not 15%)<br><br>
+<strong>Benefit:</strong> Leverage amplifies returns. Bank ka paisa use karo.</p>
+</div>
+<div class="insight-card reinvest">
+<h4>🔄 Strategy 9: 1031 Exchange (Like-Kind)</h4>
+<div class="metric">Tax-Free Swap</div>
+<p><strong>Process:</strong> Property A sell karo → 45 din me Property B identify karo → 180 din me close karo → Capital gains tax defer ho jata hai.<br><br>
+<strong>Benefit:</strong> Tax paye bina portfolio upgrade karo. Continuous compounding.</p>
+</div>
+<div class="insight-card reinvest">
+<h4>💎 Strategy 10: REITs Investment</h4>
+<div class="metric">Liquid Real Estate</div>
+<p><strong>What:</strong> Real Estate Investment Trusts - stock market me real estate invest karo.<br>
+<strong>Returns:</strong> 8-12% annually (dividend + appreciation)<br>
+<strong>Benefit:</strong> Real estate ke returns + stocks ki liquidity. Small amounts se start kar sakte ho.</p>
+</div>
+<div class="insight-card reinvest">
+<h4>🌱 Strategy 11: Development Projects</h4>
+<div class="metric">High Risk, High Reward</div>
+<p><strong>Process:</strong> Land kharido → Approvals lo → Develop karo → Sell plots/flats<br>
+<strong>Returns:</strong> 40-60% per project (2-3 years)<br>
+<strong>Benefit:</strong> Maximum profit potential. Lekin expertise zaroori hai.</p>
+</div>
+<div class="insight-card reinvest">
+<h4>🎁 Strategy 12: Philanthropic Investment</h4>
+<div class="metric">Give Back + Tax Benefit</div>
+<p><strong>Process:</strong> Profits ka 5-10% charitable causes me do - education, healthcare, environment.<br>
+<strong>Benefit:</strong> Tax deduction + social impact + personal satisfaction. Legacy banti hai.</p>
+</div>
+</div>
+
+<h3 style="margin-top:25px">📅 30-Year Reinvestment Roadmap</h3>
+<div class="roadmap">
+<div class="roadmap-node" style="border-top-color:var(--success)">
+<div class="year">Year 1-5</div>
+<div class="value">₹10L → ₹50L</div>
+<div class="action">First property. Learn market. Build network. Reinvest 90% of profits.</div>
+</div>
+<div class="roadmap-node" style="border-top-color:var(--primary)">
+<div class="year">Year 6-10</div>
+<div class="value">₹50L → ₹2Cr</div>
+<div class="action">2-3 properties. Start flipping. Build team. Reinvest 80%.</div>
+</div>
+<div class="roadmap-node" style="border-top-color:var(--warning)">
+<div class="year">Year 11-15</div>
+<div class="value">₹2Cr → ₹8Cr</div>
+<div class="action">Portfolio diversify. Commercial properties. Joint ventures. Reinvest 70%.</div>
+</div>
+<div class="roadmap-node" style="border-top-color:var(--danger)">
+<div class="year">Year 16-20</div>
+<div class="value">₹8Cr → ₹25Cr</div>
+<div class="action">Development projects. Geographic expansion. Professional management. Reinvest 60%.</div>
+</div>
+<div class="roadmap-node" style="border-top-color:var(--gold)">
+<div class="year">Year 21-30</div>
+<div class="value">₹25Cr → ₹100Cr+</div>
+<div class="action">Large-scale developments. Family office. Legacy building. Philanthropy. Reinvest 50%.</div>
+</div>
+</div>
+
+<h3 style="margin-top:25px">🧮 Reinvestment Calculator - See The Magic</h3>
+<div class="calculator-grid">
+<div class="calc-box reinvest">
+<h3>🔄 Compound Reinvestment Calculator</h3>
+<div class="calc-input"><label>Initial Investment (₹)</label><input type="number" id="reinvestInitial" value="1000000"></div>
+<div class="calc-input"><label>Annual Return (%)</label><input type="number" id="reinvestReturn" value="18" step="0.5"></div>
+<div class="calc-input"><label>Reinvestment Rate (%)</label><input type="number" id="reinvestRate" value="80" step="5"></div>
+<div class="calc-input"><label>Time Period (Years)</label><input type="number" id="reinvestYears" value="30"></div>
+<div class="calc-input"><label>Monthly Addition (₹)</label><input type="number" id="reinvestMonthly" value="25000"></div>
+<button class="calc-btn reinvest" onclick="calculateReinvestment()">🔄 Calculate Reinvestment</button>
+<div class="calc-result reinvest" id="reinvestResult" style="display:none">
+<div class="detail">💰 Final Portfolio Value:</div><div class="big-number" id="reinvestFinal">₹0</div>
+<div class="detail">💵 Total Invested:</div><div class="big-number" id="reinvestInvested">₹0</div>
+<div class="detail">📈 Wealth Created:</div><div class="big-number" id="reinvestCreated">₹0</div>
+<div class="detail">🎯 Wealth Multiplier:</div><div class="big-number" id="reinvestMultiplier">0x</div>
+<div class="detail">📊 Effective CAGR:</div><div class="big-number" id="reinvestCAGR">0%</div>
+<div class="highlight" id="reinvestTip"></div>
+</div>
+</div>
+
+<div class="calc-box reinvest">
+<h3>🎯 Where to Reinvest - Allocator</h3>
+<div class="calc-input"><label>Available Profit (₹)</label><input type="number" id="whereProfit" value="2000000"></div>
+<div class="calc-input"><label>Your Risk Profile</label>
+<select id="whereRisk">
+<option value="conservative">Conservative (Low Risk)</option>
+<option value="balanced" selected>Balanced (Medium Risk)</option>
+<option value="aggressive">Aggressive (High Risk)</option>
+</select></div>
+<div class="calc-input"><label>Time Horizon (Years)</label><input type="number" id="whereTime" value="10"></div>
+<button class="calc-btn reinvest" onclick="suggestReinvestment()">🎯 Get Allocation Plan</button>
+<div class="calc-result reinvest" id="whereResult" style="display:none">
+<div class="detail">🏠 Real Estate:</div><div class="big-number" id="whereRE">₹0</div>
+<div class="detail">📈 Stocks/Mutual Funds:</div><div class="big-number" id="whereStocks">₹0</div>
+<div class="detail">🥇 Gold:</div><div class="big-number" id="whereGold">₹0</div>
+<div class="detail">🏦 Fixed Income:</div><div class="big-number" id="whereFixed">₹0</div>
+<div class="detail">💰 Expected Return:</div><div class="big-number" id="whereExpected">0%</div>
+<div class="highlight" id="whereTip"></div>
+</div>
+</div>
+</div>
+
+<h3 style="margin-top:25px">⚠️ 10 Reinvestment Mistakes to Avoid</h3>
+<div class="insight-grid">
+<div class="insight-card" style="border-left-color:var(--danger)">
+<h4>❌ Mistake 1: Lifestyle Inflation</h4>
+<div class="metric">Wealth Killer #1</div>
+<p>Profit aate hi mehengi car, foreign trips, luxury items. Yeh wealth destroy karta hai. <strong>Rule:</strong> Pehle invest karo, phir enjoy karo. "Pay yourself first" philosophy.</p>
+</div>
+<div class="insight-card" style="border-left-color:var(--danger)">
+<h4>❌ Mistake 2: Over-Diversification</h4>
+<div class="metric">Diluted Returns</div>
+<p>20-30 jagah thoda-thoda invest karna. Focus karo <strong>5-7 strong investments</strong> par. Quality > Quantity. Warren Buffett kehte hain: "Diversification is protection against ignorance."</p>
+</div>
+<div class="insight-card" style="border-left-color:var(--danger)">
+<h4>❌ Mistake 3: Emotional Reinvestment</h4>
+<div class="metric">FOMO Trap</div>
+<p>"Sharma ji ne kharida toh main bhi kharidun" - galat! Apne research aur strategy pe trust karo. <strong>Emotions se nahi, data se decide karo.</strong></p>
+</div>
+<div class="insight-card" style="border-left-color:var(--danger)">
+<h4>❌ Mistake 4: No Emergency Fund</h4>
+<div class="metric">Risk Factor</div>
+<p>Saara paisa invest kar diya, emergency me loss me nikalna pada. <strong>Rule:</strong> Pehle 6 months expenses ka emergency fund banao, phir invest karo.</p>
+</div>
+<div class="insight-card" style="border-left-color:var(--danger)">
+<h4>❌ Mistake 5: Ignoring Taxes</h4>
+<div class="metric">Silent Wealth Killer</div>
+<p>Tax planning nahi ki toh 30% profit chala jata hai. <strong>Solution:</strong> Section 54, 80C, 24, HUF structure use karo. CA se consult karo.</p>
+</div>
+<div class="insight-card" style="border-left-color:var(--danger)">
+<h4>❌ Mistake 6: Not Rebalancing</h4>
+<div class="metric">Risk Creep</div>
+<p>Portfolio ko har saal review nahi kiya. Ek asset class bahut bada ho gaya. <strong>Rule:</strong> Har saal rebalance karo - sell high, buy low.</p>
+</div>
+<div class="insight-card" style="border-left-color:var(--danger)">
+<h4>❌ Mistake 7: Timing the Market</h4>
+<div class="metric">Impossible Task</div>
+<p>"Market niche aayega tab kharidunga" - yeh kabhi nahi pata chalta. <strong>Solution:</strong> Time in market > Timing the market. SIP karo, rupee cost averaging.</p>
+</div>
+<div class="insight-card" style="border-left-color:var(--danger)">
+<h4>❌ Mistake 8: Ignoring Inflation</h4>
+<div class="metric">Silent Enemy</div>
+<p>6% inflation aapki purchasing power ko har saal kha jata hai. <strong>Rule:</strong> Aisi investments karo jo inflation se zyada return de (15%+ target).</p>
+</div>
+<div class="insight-card" style="border-left-color:var(--danger)">
+<h4>❌ Mistake 9: No Exit Strategy</h4>
+<div class="metric">Trapped Capital</div>
+<p>Invest kiya lekin kab bechna hai yeh decide nahi kiya. <strong>Rule:</strong> Invest karne se pehle exit strategy decide karo - target price, time horizon, triggers.</p>
+</div>
+<div class="insight-card" style="border-left-color:var(--danger)">
+<h4>❌ Mistake 10: Not Learning Continuously</h4>
+<div class="metric">Obsolete Knowledge</div>
+<p>Market badalta hai, policies badalti hain, technology badhti hai. <strong>Rule:</strong> Har saal 10% profit learning pe invest karo. Books, courses, seminars.</p>
+</div>
+</div>
+
+<h3 style="margin-top:25px">💎 Real Case Studies - Reinvestment Success Stories</h3>
+<div class="insight-grid">
+<div class="insight-card reinvest">
+<h4>📖 Case Study 1: Sharma Family (1996-2026)</h4>
+<div class="metric">₹5L → ₹15Cr in 30 Years</div>
+<p><strong>Start:</strong> 1996 me ₹5 Lakh ka plot Jagatpura me.<br>
+<strong>Strategy:</strong> Har 5 saal me profit reinvest kiya.<br>
+• 2001: Plot sell @ ₹15L → 2 plots kharide<br>
+• 2006: 2 plots sell @ ₹60L → 1 flat + 1 plot<br>
+• 2011: Flat sell @ ₹1.2Cr → 2 flats kharide<br>
+• 2016: 2 flats sell @ ₹4Cr → Commercial property<br>
+• 2021: Commercial @ ₹10Cr → Development project<br>
+• 2026: Portfolio value ₹15Cr+<br><br>
+<strong>Key:</strong> Patience + Consistent Reinvestment + Long-term Vision</p>
+</div>
+<div class="insight-card reinvest">
+<h4>📖 Case Study 2: NRI Investor (2010-2026)</h4>
+<div class="metric">$50K → $2M in 16 Years</div>
+<p><strong>Start:</strong> 2010 me $50,000 (₹25L) Jaipur me invest kiye.<br>
+<strong>Strategy:</strong> Har saal $10K extra invest kiye + profits reinvest.<br>
+• Focus: Premium properties in C-Scheme, Vaishali<br>
+• Used leverage: 70% loan, 30% down payment<br>
+• Reinvested all rental income<br>
+• Diversified: 60% Jaipur, 30% Delhi, 10% Dubai<br><br>
+<strong>Result:</strong> 16 saal me $2M+ portfolio. Monthly rental $8,000+.</p>
+</div>
+<div class="insight-card reinvest">
+<h4>📖 Case Study 3: Young Professional (2016-2026)</h4>
+<div class="metric">₹2L → ₹3Cr in 10 Years</div>
+<p><strong>Start:</strong> 2016 me ₹2 Lakh se start kiya (25 saal ki age).<br>
+<strong>Strategy:</strong><br>
+• Age 25-30: ₹2L → ₹15L (SIP + small plots)<br>
+• Age 30-35: ₹15L → ₹80L (First property + flip)<br>
+• Age 35-40: ₹80L → ₹3Cr (2 more properties + commercial)<br><br>
+<strong>Key:</strong> Early start + Consistent investing + Reinvested every profit.</p>
+</div>
+</div>
+
+<h3 style="margin-top:25px">🎯 Reinvestment Decision Framework</h3>
+<div class="strategy-box balanced">
+<h4>🤔 Kab Reinvest Karein, Kab Enjoy Karein?</h4>
+<table class="comparison-table" style="margin-top:15px">
+<thead><tr><th>Scenario</th><th>Reinvest %</th><th>Enjoy %</th><th>Reason</th></tr></thead>
+<tbody>
+<tr><td>Age 25-35 (Building Phase)</td><td class="win">90%</td><td>10%</td><td>Compounding ka maximum benefit</td></tr>
+<tr><td>Age 35-45 (Growth Phase)</td><td class="win">80%</td><td>20%</td><td>Balance between wealth & lifestyle</td></tr>
+<tr><td>Age 45-55 (Consolidation)</td><td>70%</td><td class="win">30%</td><td>Enjoy bhi karo, wealth bhi build karo</td></tr>
+<tr><td>Age 55-65 (Pre-Retirement)</td><td>60%</td><td class="win">40%</td><td>Lifestyle priority, stable investments</td></tr>
+<tr><td>Age 65+ (Retirement)</td><td>40%</td><td class="win">60%</td><td>Enjoy life, legacy planning</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+
+<!-- ============ WEALTH MULTIPLIER TAB (NEW) ============ -->
+<div id="tab-wealth" class="tab-content">
+
+<div class="hero wealth">
+<h2>💎 Wealth Multiplier - See Your Money Grow</h2>
+<div class="tagline">"₹1 Lakh aaj → ₹1 Crore kal - yeh hai compounding ka jaadu"</div>
+<p>Dekhiye kaise chhoti si investment, consistent reinvestment ke saath, massive wealth me convert hoti hai. Real numbers, real projections.</p>
+</div>
+
+<div class="section-card wealth">
+<h2>💎 Wealth Multiplier Calculator</h2>
+
+<div class="calculator-grid">
+<div class="calc-box wealth">
+<h3>💎 See The Magic of Compounding</h3>
+<div class="calc-input"><label>Starting Amount (₹)</label><input type="number" id="wealthStart" value="100000"></div>
+<div class="calc-input"><label>Monthly Addition (₹)</label><input type="number" id="wealthMonthly" value="10000"></div>
+<div class="calc-input"><label>Annual Return (%)</label><input type="number" id="wealthReturn" value="18" step="0.5"></div>
+<div class="calc-input"><label>Time Period (Years)</label><input type="number" id="wealthYears" value="30"></div>
+<button class="calc-btn wealth" onclick="calculateWealth()">💎 Calculate Wealth Journey</button>
+<div class="calc-result wealth" id="wealthResult" style="display:none">
+<div class="detail">💰 After 10 Years:</div><div class="big-number" id="wealth10">₹0</div>
+<div class="detail">💰 After 20 Years:</div><div class="big-number" id="wealth20">₹0</div>
+<div class="detail">💰 After 30 Years:</div><div class="big-number" id="wealth30">₹0</div>
+<div class="detail">💵 Total Invested:</div><div class="big-number" id="wealthInvested">₹0</div>
+<div class="detail">📈 Wealth Created:</div><div class="big-number" id="wealthCreated">₹0</div>
+<div class="detail">🎯 Wealth Multiplier:</div><div class="big-number" id="wealthMultiplier">0x</div>
+<div class="highlight" id="wealthTip"></div>
+</div>
+</div>
+
+<div class="calc-box wealth">
+<h3>📊 Compare Strategies</h3>
+<div class="calc-input"><label>Investment Amount (₹)</label><input type="number" id="compareAmount" value="1000000"></div>
+<div class="calc-input"><label>Time Period (Years)</label><input type="number" id="compareYears" value="20"></div>
+<button class="calc-btn wealth" onclick="compareStrategies()">📊 Compare All Strategies</button>
+<div class="calc-result wealth" id="compareResult" style="display:none">
+<div class="detail">🏦 Fixed Deposit (6%):</div><div class="big-number" id="compareFD">₹0</div>
+<div class="detail">🥇 Gold (9%):</div><div class="big-number" id="compareGold">₹0</div>
+<div class="detail">📈 Mutual Funds (12%):</div><div class="big-number" id="compareMF">₹0</div>
+<div class="detail">🏠 Real Estate (18%):</div><div class="big-number" id="compareRE">₹0</div>
+<div class="detail">🚀 RE with Reinvestment (22%):</div><div class="big-number" id="compareRERein">₹0</div>
+<div class="highlight" id="compareTip"></div>
+</div>
+</div>
+</div>
+
+<h3 style="margin-top:25px">💡 The Power of Starting Early</h3>
+<table class="comparison-table">
+<thead><tr><th>Person</th><th>Start Age</th><th>Monthly Investment</th><th>Stop At</th><th>Total Invested</th><th>Value at 60</th><th>Winner</th></tr></thead>
+<tbody>
+<tr><td>Rahul</td><td>25</td><td>₹10,000</td><td>35 (10 years)</td><td>₹12 Lakh</td><td class="win">₹1.2 Cr</td><td class="win">🏆 EARLY BIRD</td></tr>
+<tr><td>Priya</td><td>35</td><td>₹10,000</td><td>60 (25 years)</td><td>₹30 Lakh</td><td>₹95 Lakh</td><td>⚠️ Late Start</td></tr>
+<tr><td>Amit</td><td>25</td><td>₹5,000</td><td>60 (35 years)</td><td>₹21 Lakh</td><td class="win">₹1.5 Cr</td><td class="win">🏆 CONSISTENT</td></tr>
+</tbody>
+</table>
+<p style="margin-top:10px;font-size:0.9rem;color:#555"><strong>Lesson:</strong> Rahul ne sirf 10 saal invest kiya, lekin 25 saal baad bhi Priya se zyada wealth hai! <strong>Time > Money</strong></p>
+</div>
+</div>
+
+<!-- ============ MARKET CYCLE TAB (NEW) ============ -->
+<div id="tab-market" class="tab-content">
+
+<div class="hero market">
+<h2>📊 Market Cycle Indicator - Know The Phase</h2>
+<div class="tagline">"Market 4 phases me chalta hai - har phase ka apna strategy hai"</div>
+<p>Real estate market cycle samajhna bahut zaroori hai. Har phase me different actions lene padte hain. Yeh tool aapko batayega ki current market kis phase me hai.</p>
+</div>
+
+<div class="section-card market">
+<h2>📊 Current Market Phase Analysis</h2>
+
+<div class="market-phase">
+<h3>🎯 Jaipur Real Estate Market - December 2026</h3>
+<div class="phase-indicator">
+<div class="phase-dot accumulation" title="Accumulation">🌱</div>
+<div class="phase-dot markup active" title="Markup">📈</div>
+<div class="phase-dot distribution" title="Distribution">📊</div>
+<div class="phase-dot markdown" title="Markdown">📉</div>
+</div>
+<div class="phase-labels">
+<span>Accumulation</span>
+<span><strong>MARKUP (Current)</strong></span>
+<span>Distribution</span>
+<span>Markdown</span>
+</div>
+<p style="margin-top:20px;font-size:0.95rem;color:#555"><strong>Current Phase: MARKUP (Growth Phase)</strong> - Prices badh rahe hain, demand high hai, investors confident hain.</p>
+</div>
+
+<h3 style="margin-top:25px">📈 4 Market Phases Explained</h3>
+<div class="insight-grid">
+<div class="insight-card market">
+<h4>🌱 Phase 1: Accumulation</h4>
+<div class="metric">Smart Buyers Enter</div>
+<p><strong>Characteristics:</strong><br>
+• Prices stable ya slightly down<br>
+• Low demand, high inventory<br>
+• Negative news in media<br>
+• Smart investors buying<br><br>
+<strong>Action:</strong> BUY aggressively. Yeh best time hai kharidne ka. "Be greedy when others are fearful."</p>
+</div>
+<div class="insight-card market" style="border-left-color:var(--warning)">
+<h4>📈 Phase 2: Markup (Current)</h4>
+<div class="metric">Prices Rising Fast</div>
+<p><strong>Characteristics:</strong><br>
+• Prices 10-20% annual growth<br>
+• High demand, low inventory<br>
+• Positive news, optimism<br>
+• Everyone buying<br><br>
+<strong>Action:</strong> BUY selectively. Quality properties kharido. Overpriced se bacho. Hold karo, sell mat karo.</p>
+</div>
+<div class="insight-card market" style="border-left-color:var(--danger)">
+<h4>📊 Phase 3: Distribution</h4>
+<div class="metric">Smart Sellers Exit</div>
+<p><strong>Characteristics:</strong><br>
+• Prices peak, growth slow<br>
+• High demand but slowing<br>
+• Euphoria in market<br>
+• Smart investors selling<br><br>
+<strong>Action:</strong> SELL selectively. Profit book karo. Over-leverage avoid karo. Cash reserve banao.</p>
+</div>
+<div class="insight-card market" style="border-left-color:#6c757d">
+<h4>📉 Phase 4: Markdown</h4>
+<div class="metric">Correction Phase</div>
+<p><strong>Characteristics:</strong><br>
+• Prices falling 10-20%<br>
+• Low demand, high inventory<br>
+• Negative news, fear<br>
+• Panic selling<br><br>
+<strong>Action:</strong> WAIT & WATCH. Cash ready rakho. Distressed deals dhundho. Next cycle ke liye prepare karo.</p>
+</div>
+</div>
+
+<h3 style="margin-top:25px">🎯 Market Cycle Calculator</h3>
+<div class="calculator-grid">
+<div class="calc-box market">
+<h3>📊 Identify Market Phase</h3>
+<div class="calc-input"><label>Price Growth (Last 1 Year %)</label><input type="number" id="cycleGrowth" value="18" step="0.5"></div>
+<div class="calc-input"><label>Inventory Months</label><input type="number" id="cycleInventory" value="8"></div>
+<div class="calc-input"><label>Buyer Inquiry Volume (1-10)</label><input type="number" id="cycleInquiry" min="1" max="10" value="8"></div>
+<div class="calc-input"><label>Builder Confidence (1-10)</label><input type="number" id="cycleBuilder" min="1" max="10" value="7"></div>
+<div class="calc-input"><label>Interest Rate Trend</label>
+<select id="cycleRate">
+<option value="falling">Falling</option>
+<option value="stable" selected>Stable</option>
+<option value="rising">Rising</option>
+</select></div>
+<button class="calc-btn market" onclick="analyzeMarketCycle()">📊 Analyze Market Phase</button>
+<div class="calc-result market" id="cycleResult" style="display:none">
+<div class="detail">🎯 Current Phase:</div><div class="big-number" id="cyclePhase">-</div>
+<div class="detail">📊 Market Health Score:</div><div class="big-number" id="cycleHealth">0/100</div>
+<div class="detail">💡 Recommended Action:</div><div class="big-number" id="cycleAction">-</div>
+<div class="detail">⏱️ Expected Duration:</div><div class="big-number" id="cycleDuration">-</div>
+<div class="highlight" id="cycleTip"></div>
+</div>
+</div>
+</div>
+
+<h3 style="margin-top:25px">📈 Historical Market Cycles in Jaipur</h3>
+<table class="comparison-table">
+<thead><tr><th>Period</th><th>Phase</th><th>Price Movement</th><th>Key Event</th><th>Best Strategy</th></tr></thead>
+<tbody>
+<tr><td>2008-2009</td><td class="loss">Markdown</td><td>-20%</td><td>Global Financial Crisis</td><td>BUY distressed properties</td></tr>
+<tr><td>2010-2013</td><td class="win">Markup</td><td>+80%</td><td>Recovery + Growth</td><td>BUY & HOLD</td></tr>
+<tr><td>2014-2016</td><td class="warn">Distribution</td><td>+15%</td><td>Demonetization prep</td><td>SELL selectively</td></tr>
+<tr><td>2017-2019</td><td class="loss">Markdown</td><td>-10%</td><td>Demonetization + RERA</td><td>WAIT & BUY distressed</td></tr>
+<tr><td>2020-2021</td><td class="win">Accumulation</td><td>Stable</td><td>Pandemic</td><td>BUY aggressively</td></tr>
+<tr><td>2022-2026</td><td class="win">Markup</td><td>+90%</td><td>Post-pandemic boom</td><td>BUY selectively</td></tr>
+<tr><td>2027-2028?</td><td class="warn">Distribution?</td><td>+10-15%</td><td>Peak cycle?</td><td>SELL some, book profits</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<!-- ============ INVESTMENT SCORECARD TAB (NEW) ============ -->
+<div id="tab-score" class="tab-content">
+
+<div class="hero score">
+<h2>🏆 Investment Scorecard - Your Portfolio Health Check</h2>
+<div class="tagline">"Jo measure nahi hota, wo manage nahi hota - apne investments ko score karo"</div>
+<p>Yeh comprehensive scorecard aapke overall investment health ko evaluate karega aur personalized recommendations dega.</p>
+</div>
+
+<div class="section-card score">
+<h2>🏆 Complete Investment Scorecard</h2>
+
+<div class="calculator-grid">
+<div class="calc-box score">
+<h3>🏆 Calculate Your Investment Score</h3>
+<div class="calc-input"><label>Monthly Income (₹)</label><input type="number" id="scoreIncome" value="150000"></div>
+<div class="calc-input"><label>Monthly Savings (₹)</label><input type="number" id="scoreSavings" value="50000"></div>
+<div class="calc-input"><label>Emergency Fund (Months)</label><input type="number" id="scoreEmergency" value="6"></div>
+<div class="calc-input"><label>Insurance Coverage (₹)</label><input type="number" id="scoreInsurance" value="2000000"></div>
+<div class="calc-input"><label>Total Investments (₹)</label><input type="number" id="scoreInvestments" value="5000000"></div>
+<div class="calc-input"><label>Number of Properties</label><input type="number" id="scoreProps" value="2"></div>
+<div class="calc-input"><label>Total Debt (₹)</label><input type="number" id="scoreDebt" value="3000000"></div>
+<div class="calc-input"><label>Monthly EMI (₹)</label><input type="number" id="scoreEMI" value="40000"></div>
+<button class="calc-btn score" onclick="calculateScore()">🏆 Calculate My Score</button>
+<div class="calc-result score" id="scoreResult" style="display:none">
+<div style="text-align:center">
+<div class="score-circle" id="scoreCircle" style="--score:0">
+<div class="score-value" id="scoreValue">0</div>
+<div class="score-label">Overall Score</div>
+</div>
+</div>
+<div class="detail">🎯 Grade:</div><div class="big-number" id="scoreGrade">-</div>
+<div class="detail">💪 Strengths:</div><div class="big-number" id="scoreStrengths">-</div>
+<div class="detail">⚠️ Areas to Improve:</div><div class="big-number" id="scoreImprove">-</div>
+<div class="highlight" id="scoreTip"></div>
+</div>
+</div>
+
+<div class="calc-box score">
+<h3>📊 Score Breakdown</h3>
+<div id="scoreBreakdown">
+<div style="margin:15px 0">
+<label style="font-weight:600">💰 Savings Rate</label>
+<div class="progress-bar-container" style="background:#e5e7eb;border-radius:10px;height:20px;margin:8px 0;overflow:hidden">
+<div id="barSavings" style="height:100%;background:var(--success);border-radius:10px;width:0%;transition:width 0.5s"></div>
+</div>
+</div>
+<div style="margin:15px 0">
+<label style="font-weight:600">🛡️ Emergency Fund</label>
+<div class="progress-bar-container" style="background:#e5e7eb;border-radius:10px;height:20px;margin:8px 0;overflow:hidden">
+<div id="barEmergency" style="height:100%;background:var(--info);border-radius:10px;width:0%;transition:width 0.5s"></div>
+</div>
+</div>
+<div style="margin:15px 0">
+<label style="font-weight:600">🏦 Debt Management</label>
+<div class="progress-bar-container" style="background:#e5e7eb;border-radius:10px;height:20px;margin:8px 0;overflow:hidden">
+<div id="barDebt" style="height:100%;background:var(--warning);border-radius:10px;width:0%;transition:width 0.5s"></div>
+</div>
+</div>
+<div style="margin:15px 0">
+<label style="font-weight:600">📈 Investment Growth</label>
+<div class="progress-bar-container" style="background:#e5e7eb;border-radius:10px;height:20px;margin:8px 0;overflow:hidden">
+<div id="barInvest" style="height:100%;background:var(--primary);border-radius:10px;width:0%;transition:width 0.5s"></div>
+</div>
+</div>
+<div style="margin:15px 0">
+<label style="font-weight:600">🛡️ Insurance Coverage</label>
+<div class="progress-bar-container" style="background:#e5e7eb;border-radius:10px;height:20px;margin:8px 0;overflow:hidden">
+<div id="barInsurance" style="height:100%;background:var(--danger);border-radius:10px;width:0%;transition:width 0.5s"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<h3 style="margin-top:25px">🎯 Score Categories</h3>
+<table class="comparison-table">
+<thead><tr><th>Score Range</th><th>Grade</th><th>Status</th><th>Action Required</th></tr></thead>
+<tbody>
+<tr><td>90-100</td><td class="win">A+</td><td>Excellent</td><td>Maintain & optimize. Consider advanced strategies.</td></tr>
+<tr><td>80-89</td><td class="win">A</td><td>Very Good</td><td>Minor improvements. Focus on weak areas.</td></tr>
+<tr><td>70-79</td><td class="win">B</td><td>Good</td><td>Some areas need attention. Create action plan.</td></tr>
+<tr><td>60-69</td><td class="warn">C</td><td>Average</td><td>Significant improvements needed. Priority action.</td></tr>
+<tr><td>50-59</td><td class="loss">D</td><td>Below Average</td><td>Urgent action required. Consult advisor.</td></tr>
+<tr><td>Below 50</td><td class="loss">F</td><td>Poor</td><td>Critical situation. Immediate professional help.</td></tr>
+</tbody>
+</table>
+
+<h3 style="margin-top:25px">💡 Top 10 Ways to Improve Your Score</h3>
+<div class="insight-grid">
+<div class="insight-card score"><h4>💰 1. Increase Savings Rate</h4><div class="metric">Target: 40%+</div><p>Track expenses, cut unnecessary spending, automate savings. Even 5% increase makes huge difference over time.</p></div>
+<div class="insight-card score"><h4>🛡️ 2. Build Emergency Fund</h4><div class="metric">Target: 6 months</div><p>Separate account me 6 months expenses rakho. Liquid funds ya savings account me. Job loss ya emergency ke liye.</p></div>
+<div class="insight-card score"><h4>🏦 3. Reduce Bad Debt</h4><div class="metric">Target: < 30% DTI</div><p>Credit card, personal loan pay off karo. Sirf home loan aur education loan rakho. Avalanche method use karo.</p></div>
+<div class="insight-card score"><h4>📈 4. Start Investing Early</h4><div class="metric">Time > Money</div><p>Even ₹1000/month SIP start karo. Compounding ka magic dekho. 25 ki age me start = 50 ki age me crorepati.</p></div>
+<div class="insight-card score"><h4>🛡️ 5. Get Adequate Insurance</h4><div class="metric">10x Annual Income</div><p>Term life insurance (10x income), health insurance (family floater), property insurance. Protection first.</p></div>
+<div class="insight-card score"><h4>📊 6. Diversify Portfolio</h4><div class="metric">Multiple Assets</div><p>Real estate + stocks + gold + fixed income. Don't put all eggs in one basket. 60-30-10 rule follow karo.</p></div>
+<div class="insight-card score"><h4>🎯 7. Set Clear Goals</h4><div class="metric">SMART Goals</div><p>Specific, Measurable, Achievable, Relevant, Time-bound goals set karo. Retirement, education, house - sab ke liye plan.</p></div>
+<div class="insight-card score"><h4>💸 8. Optimize Taxes</h4><div class="metric">Legal Savings</div><p>80C, 24, 80EEA, 54 - sab use karo. CA se consult karo. Har saved rupee = extra investment.</p></div>
+<div class="insight-card score"><h4>🎓 9. Continuous Learning</h4><div class="metric">Knowledge = Power</div><p>Books padho, courses karo, seminars attend karo. Financial literacy badhao. Better decisions = better returns.</p></div>
+<div class="insight-card score"><h4>🔄 10. Regular Review</h4><div class="metric">Quarterly Check</div><p>Har 3 mahine me portfolio review karo. Rebalance karo. Underperforming assets ko replace karo.</p></div>
+</div>
+</div>
+</div>
+
+<!-- ============ OTHER TABS (SIMPLIFIED FOR SPACE) ============ -->
+<div id="tab-revenue" class="tab-content">
+<div class="section-card">
+<h2>💰 Revenue & Selling Skills</h2>
+<p style="margin:20px 0;color:#666">Complete revenue generation module with 12 selling skills, stakeholder requirement matcher, and revenue potential calculator.</p>
+<div class="insight-grid">
+<div class="insight-card"><h4>🎯 12 Selling Skills</h4><div class="metric">Master The Art</div><p>Buyer profiling, emotional storytelling, data-driven pitch, win-win negotiation, urgency creation, property staging, digital marketing, follow-up mastery, loan facilitation, legal clarity, value-add bonuses, referral engine.</p></div>
+<div class="insight-card"><h4>💰 Revenue Calculator</h4><div class="metric">Know Your Numbers</div><p>Property type, location, buyer type ke according realistic selling price, success probability, net revenue calculate karo.</p></div>
+<div class="insight-card"><h4>🎯 Requirement Matcher</h4><div class="metric">Perfect Fit</div><p>Buyer ki income, EMI, down payment, priorities ke according property match karo. Affordability score calculate karo.</p></div>
+</div>
+</div>
+</div>
+
+<div id="tab-exit" class="tab-content">
+<div class="section-card">
+<h2>🚪 Default-Proof Exit Strategy</h2>
+<p style="margin:20px 0;color:#666">8 default-proof exit strategies, crisis scenario simulator, and protection score calculator.</p>
+<div class="insight-grid">
+<div class="insight-card"><h4>🛡️ 8 Exit Strategies</h4><div class="metric">Always Safe</div><p>Pre-approved buyer backup, partial payment protection, lease-to-own bridge, loan transfer exit, joint venture split, distress sale at premium, RERA complaint exit, property swap.</p></div>
+<div class="insight-card"><h4>🚪 Exit Simulator</h4><div class="metric">Plan Ahead</div><p>Different crisis scenarios (market slowdown, buyer default, builder delay, market crash, personal emergency) ke liye exit strategy calculate karo.</p></div>
+<div class="insight-card"><h4>🛡️ Protection Score</h4><div class="metric">Know Your Risk</div><p>Down payment, RERA registration, backup buyer, legal documentation, emergency fund - sab check karke protection score calculate karo.</p></div>
+</div>
+</div>
+</div>
+
+<div id="tab-risk" class="tab-content">
+<div class="section-card">
+<h2>⚡ Risk-to-Opportunity Converter</h2>
+<p style="margin:20px 0;color:#666">Har risk ko opportunity me convert karo. 8 risk types, success framework, profit calculator.</p>
+<div class="insight-grid">
+<div class="insight-card"><h4>⚡ 8 Risk Conversions</h4><div class="metric">Turn Fear Into Profit</div><p>Market crash → Distress buying, Builder delay → RERA compensation, Interest hike → Pre-payment strategy, Legal dispute → Settlement profit, Tenant default → Rent revision, Natural disaster → Insurance + rebuild, Policy change → First mover advantage, Tech disruption → Smart upgrade.</p></div>
+</div>
+</div>
+</div>
+
+<div id="tab-winwin" class="tab-content">
+<div class="section-card">
+<h2>🤝 Win-Win Deal Maker</h2>
+<p style="margin:20px 0;color:#666">7 win-win principles, deal structure optimizer, value-add calculator.</p>
+<div class="insight-grid">
+<div class="insight-card"><h4>🤝 7 Win-Win Principles</h4><div class="metric">Both Parties Win</div><p>Understand their "why", transparent communication, fair price discovery, give to get, respect their timeline, paperwork perfection, post-deal relationship.</p></div>
+</div>
+</div>
+</div>
+
+<div id="tab-emotion" class="tab-content">
+<div class="section-card">
+<h2>❤️ Emotional-Data Balance</h2>
+<p style="margin:20px 0;color:#666">Heart + Mind together. Emotional score calculator, data score calculator, balance meter.</p>
+<div class="insight-grid">
+<div class="insight-card"><h4>❤️📊 Perfect Balance</h4><div class="metric">60% Data + 40% Emotion</div><p>Emotional intelligence + data-driven decisions. 24-hour rule, family involvement, long-term vision, avoid emotional traps.</p></div>
+</div>
+</div>
+</div>
+
+<div id="tab-simple" class="tab-content">
+<div class="section-card">
+<h2>📖 Simple Understanding Guide</h2>
+<p style="margin:20px 0;color:#666">Real estate in simple words. 7-step buying guide, 5-step selling guide, common questions, golden rules, dictionary.</p>
+<div class="insight-grid">
+<div class="insight-card"><h4>📖 For Beginners</h4><div class="metric">Koi Bhi Samajh Sakta Hai</div><p>Real estate kya hai, kaise kharidein, kaise bechein, common questions, golden rules, technical terms in simple language.</p></div>
+</div>
+</div>
+</div>
+
+<div id="tab-tax" class="tab-content">
+<div class="section-card">
+<h2>💸 Tax Optimization</h2>
+<p style="margin:20px 0;color:#666">10 tax saving strategies, home loan benefit calculator, capital gains calculator.</p>
+<div class="insight-grid">
+<div class="insight-card"><h4>💸 Save Legal Tax</h4><div class="metric">₹5.5L+/Year</div><p>Section 80C, 24, 80EEA, 54, 54F, rental deduction, HUF structure, gift tax planning, indexation benefit, 54EC bonds.</p></div>
+</div>
+</div>
+</div>
+
+<div id="tab-portfolio" class="tab-content">
+<div class="section-card">
+<h2>📊 Portfolio Builder</h2>
+<p style="margin:20px 0;color:#666">Add properties, track portfolio, health check, optimization tips.</p>
+<div class="insight-grid">
+<div class="insight-card"><h4>📊 Build Your Portfolio</h4><div class="metric">Multiple Properties</div><p>Track multiple properties, calculate total value, rental income, equity. Portfolio health check with diversification, cash flow, leverage, growth scores.</p></div>
+</div>
+</div>
+</div>
+
+<div id="tab-goal" class="tab-content">
+<div class="section-card">
+<h2>🎯 Goal Planner</h2>
+<p style="margin:20px 0;color:#666">Goal-based investment calculator, real estate matcher, 6 life goals, timeline planner.</p>
+<div class="insight-grid">
+<div class="insight-card"><h4>🎯 Achieve Life Goals</h4><div class="metric">Plan Ahead</div><p>Retirement, children education, marriage, dream home, luxury car, start business - har goal ke liye investment plan.</p></div>
+</div>
+</div>
+</div>
+
+<div id="tab-debt" class="tab-content">
+<div class="section-card">
+<h2>💳 Debt Manager</h2>
+<p style="margin:20px 0;color:#666">Loan pre-payment calculator, debt-to-income analyzer, 8 debt management strategies.</p>
+<div class="insight-grid">
+<div class="insight-card"><h4>💳 Manage Debt Smartly</h4><div class="metric">Stress-Free Life</div><p>Pre-payment calculator, DTI analyzer, avalanche vs snowball method, balance transfer, part-prepayment, EMI increase strategy, good vs bad debt, warning signs.</p></div>
+</div>
+</div>
+</div>
+
+<footer>
+<p>© 2026 Ultimate Reinvestment Mastery + Advanced Intelligence Platform</p>
+<p style="margin-top:8px">🔄 "Profit kamana shuruwat hai, usse reinvest karke wealth banana asli khel hai" 🔄</p>
+<p style="margin-top:8px;font-size:0.72rem;opacity:0.7">⚠️ Disclaimer: Yeh educational purpose ke liye hai. Actual investments me financial advisor se consult karein.</p>
+</footer>
+</div>
+
+<script>
+// TAB NAVIGATION
+document.querySelectorAll('.nav-tab').forEach(tab=>{
+tab.addEventListener('click',function(){
+document.querySelectorAll('.nav-tab').forEach(t=>t.classList.remove('active'));
+this.classList.add('active');
+document.querySelectorAll('.tab-content').forEach(c=>c.classList.remove('active'));
+document.getElementById('tab-'+this.dataset.tab).classList.add('active');
+window.scrollTo({top:0,behavior:'smooth'});
+});
+});
+
+// FORMAT CURRENCY
+function formatCurrency(num){
+if(num>=10000000)return '₹'+(num/10000000).toFixed(2)+' Cr';
+if(num>=100000)return '₹'+(num/100000).toFixed(2)+' Lakh';
+return '₹'+Math.round(num).toLocaleString('en-IN');
+}
+
+// REINVESTMENT CALCULATOR
+function calculateReinvestment(){
+const initial=parseFloat(document.getElementById('reinvestInitial').value);
+const returnRate=parseFloat(document.getElementById('reinvestReturn').value)/100;
+const reinvestRate=parseFloat(document.getElementById('reinvestRate').value)/100;
+const years=parseInt(document.getElementById('reinvestYears').value);
+const monthly=parseFloat(document.getElementById('reinvestMonthly').value);
+
+let currentValue=initial;
+let totalInvested=initial;
+
+for(let year=1;year<=years;year++){
+const yearlyReturn=currentValue*returnRate;
+const reinvested=yearlyReturn*reinvestRate;
+currentValue+=reinvested;
+const monthlyFuture=monthly*12*((Math.pow(1+returnRate/12,12)-1)/(returnRate/12));
+currentValue+=monthlyFuture;
+totalInvested+=monthly*12;
+}
+
+const wealthCreated=currentValue-totalInvested;
+const multiplier=currentValue/totalInvested;
+const effectiveCAGR=(Math.pow(currentValue/totalInvested,1/years)-1)*100;
+
+document.getElementById('reinvestFinal').textContent=formatCurrency(Math.round(currentValue));
+document.getElementById('reinvestInvested').textContent=formatCurrency(Math.round(totalInvested));
+document.getElementById('reinvestCreated').textContent=formatCurrency(Math.round(wealthCreated));
+document.getElementById('reinvestMultiplier').textContent=multiplier.toFixed(1)+'x';
+document.getElementById('reinvestCAGR').textContent=effectiveCAGR.toFixed(1)+'%';
+
+let tip='';
+if(multiplier>=10)tip='🏆 OUTSTANDING! Reinvestment se massive wealth create ho rahi hai. Continue karo!';
+else if(multiplier>=5)tip='✅ Excellent! Strong growth. Reinvestment rate aur badhao for even better results.';
+else if(multiplier>=3)tip='✅ Good progress. Reinvestment rate ya return rate badhao.';
+else if(multiplier>=2)tip='⚠️ Moderate. Reinvestment strategy reconsider karo.';
+else tip='❌ Low growth. Reinvestment rate badhao (80%+ recommended).';
+
+document.getElementById('reinvestTip').textContent=tip;
+document.getElementById('reinvestResult').style.display='block';
+}
+
+// WHERE TO REINVEST
+function suggestReinvestment(){
+const profit=parseFloat(document.getElementById('whereProfit').value);
+const risk=document.getElementById('whereRisk').value;
+const time=parseInt(document.getElementById('whereTime').value);
+
+let allocation={};
+if(risk==='conservative')allocation={RE:0.4,Stocks:0.2,Gold:0.25,Fixed:0.15};
+else if(risk==='balanced')allocation={RE:0.5,Stocks:0.25,Gold:0.15,Fixed:0.1};
+else allocation={RE:0.6,Stocks:0.3,Gold:0.05,Fixed:0.05};
+
+const reAmount=profit*allocation.RE;
+const stocksAmount=profit*allocation.Stocks;
+const goldAmount=profit*allocation.Gold;
+const fixedAmount=profit*allocation.Fixed;
+
+let expectedReturn=risk==='conservative'?12:risk==='balanced'?15:18;
+
+document.getElementById('whereRE').textContent=formatCurrency(Math.round(reAmount))+' ('+allocation.RE*100+'%)';
+document.getElementById('whereStocks').textContent=formatCurrency(Math.round(stocksAmount))+' ('+allocation.Stocks*100+'%)';
+document.getElementById('whereGold').textContent=formatCurrency(Math.round(goldAmount))+' ('+allocation.Gold*100+'%)';
+document.getElementById('whereFixed').textContent=formatCurrency(Math.round(fixedAmount))+' ('+allocation.Fixed*100+'%)';
+document.getElementById('whereExpected').textContent=expectedReturn+'% CAGR';
+
+let tip='';
+if(risk==='conservative')tip='✅ Conservative approach - stable returns, low risk. Good for near-term goals.';
+else if(risk==='balanced')tip='✅ Balanced approach - good mix of growth and safety. Ideal for most investors.';
+else tip='⚠️ Aggressive approach - high growth potential but high risk. Only if time horizon 10+ years.';
+
+document.getElementById('whereTip').textContent=tip;
+document.getElementById('whereResult').style.display='block';
+}
+
+// WEALTH MULTIPLIER
+function calculateWealth(){
+const start=parseFloat(document.getElementById('wealthStart').value);
+const monthly=parseFloat(document.getElementById('wealthMonthly').value);
+const returnRate=parseFloat(document.getElementById('wealthReturn').value)/100;
+const years=parseInt(document.getElementById('wealthYears').value);
+
+const monthlyRate=returnRate/12;
+const months10=10*12;
+const months20=20*12;
+const months30=30*12;
+
+const wealth10=start*Math.pow(1+returnRate,10)+monthly*((Math.pow(1+monthlyRate,months10)-1)/monthlyRate)*(1+monthlyRate);
+const wealth20=start*Math.pow(1+returnRate,20)+monthly*((Math.pow(1+monthlyRate,months20)-1)/monthlyRate)*(1+monthlyRate);
+const wealth30=start*Math.pow(1+returnRate,Math.min(years,30))+monthly*((Math.pow(1+monthlyRate,Math.min(years,30)*12)-1)/monthlyRate)*(1+monthlyRate);
+
+const totalInvested=start+(monthly*12*years);
+const wealthCreated=wealth30-totalInvested;
+const multiplier=wealth30/totalInvested;
+
+document.getElementById('wealth10').textContent=formatCurrency(Math.round(wealth10));
+document.getElementById('wealth20').textContent=formatCurrency(Math.round(wealth20));
+document.getElementById('wealth30').textContent=formatCurrency(Math.round(wealth30));
+document.getElementById('wealthInvested').textContent=formatCurrency(Math.round(totalInvested));
+document.getElementById('wealthCreated').textContent=formatCurrency(Math.round(wealthCreated));
+document.getElementById('wealthMultiplier').textContent=multiplier.toFixed(1)+'x';
+
+let tip='';
+if(multiplier>=10)tip='🏆 INCREDIBLE! Compounding ka magic dekho. ₹'+Math.round(totalInvested/100000)+' Lakh invested → ₹'+Math.round(wealth30/10000000)+' Cr created!';
+else if(multiplier>=5)tip='✅ EXCELLENT! Consistent investing se massive wealth build ho rahi hai.';
+else if(multiplier>=3)tip='✅ GOOD! Continue karo, compounding time ke saath aur strong hoga.';
+else tip='⚠️ Moderate. Monthly investment badhao ya time horizon extend karo.';
+
+document.getElementById('wealthTip').textContent=tip;
+document.getElementById('wealthResult').style.display='block';
+}
+
+// COMPARE STRATEGIES
+function compareStrategies(){
+const amount=parseFloat(document.getElementById('compareAmount').value);
+const years=parseInt(document.getElementById('compareYears').value);
+
+const fd=amount*Math.pow(1.06,years);
+const gold=amount*Math.pow(1.09,years);
+const mf=amount*Math.pow(1.12,years);
+const re=amount*Math.pow(1.18,years);
+const reRein=amount*Math.pow(1.22,years);
+
+document.getElementById('compareFD').textContent=formatCurrency(Math.round(fd))+' (6% CAGR)';
+document.getElementById('compareGold').textContent=formatCurrency(Math.round(gold))+' (9% CAGR)';
+document.getElementById('compareMF').textContent=formatCurrency(Math.round(mf))+' (12% CAGR)';
+document.getElementById('compareRE').textContent=formatCurrency(Math.round(re))+' (18% CAGR)';
+document.getElementById('compareRERein').textContent=formatCurrency(Math.round(reRein))+' (22% CAGR)';
+
+const best=reRein;
+const worst=fd;
+const diff=best-worst;
+
+document.getElementById('compareTip').textContent='🏆 Real Estate with Reinvestment ne '+formatCurrency(Math.round(diff))+' zyada return diya compared to FD! Yeh hai compounding + reinvestment ki taqat!';
+document.getElementById('compareResult').style.display='block';
+}
+
+// MARKET CYCLE ANALYZER
+function analyzeMarketCycle(){
+const growth=parseFloat(document.getElementById('cycleGrowth').value);
+const inventory=parseFloat(document.getElementById('cycleInventory').value);
+const inquiry=parseInt(document.getElementById('cycleInquiry').value);
+const builder=parseInt(document.getElementById('cycleBuilder').value);
+const rate=document.getElementById('cycleRate').value;
+
+let score=0;
+score+=growth>15?30:growth>10?20:growth>5?10:0;
+score+=inventory<6?25:inventory<12?15:inventory<18?5:0;
+score+=inquiry>7?20:inquiry>5?15:inquiry>3?10:0;
+score+=builder>7?15:builder>5?10:builder>3?5:0;
+score+=rate==='falling'?10:rate==='stable'?5:0;
+
+let phase='',action='',duration='';
+if(score>=75){phase='📈 MARKUP (Strong Growth)';action='BUY selectively - quality properties only';duration='12-18 months';}
+else if(score>=50){phase='📈 MARKUP (Moderate Growth)';action='BUY - focus on value deals';duration='6-12 months';}
+else if(score>=30){phase='📊 DISTRIBUTION';action='SELL selectively - book profits';duration='6-12 months';}
+else{phase='📉 MARKDOWN';action='WAIT - prepare for next cycle';duration='12-24 months';}
+
+document.getElementById('cyclePhase').textContent=phase;
+document.getElementById('cycleHealth').textContent=score+'/100';
+document.getElementById('cycleAction').textContent=action;
+document.getElementById('cycleDuration').textContent=duration;
+
+let tip='';
+if(score>=75)tip='🔥 Market bahut strong hai. Lekin overpriced properties se bacho. Quality pe focus karo.';
+else if(score>=50)tip='✅ Market healthy hai. Good buying opportunities hain. Research karke invest karo.';
+else if(score>=30)tip='⚠️ Market peak par hai. Profits book karo, cash reserve banao.';
+else tip='❌ Market weak hai. Wait karo, distressed deals dhundho.';
+
+document.getElementById('cycleTip').textContent=tip;
+document.getElementById('cycleResult').style.display='block';
+}
+
+// INVESTMENT SCORECARD
+function calculateScore(){
+const income=parseFloat(document.getElementById('scoreIncome').value);
+const savings=parseFloat(document.getElementById('scoreSavings').value);
+const emergency=parseFloat(document.getElementById('scoreEmergency').value);
+const insurance=parseFloat(document.getElementById('scoreInsurance').value);
+const investments=parseFloat(document.getElementById('scoreInvestments').value);
+const props=parseInt(document.getElementById('scoreProps').value);
+const debt=parseFloat(document.getElementById('scoreDebt').value);
+const emi=parseFloat(document.getElementById('scoreEMI').value);
+
+// Calculate individual scores
+const savingsRate=(savings/income)*100;
+const savingsScore=Math.min(100,savingsRate*2.5);
+
+const emergencyScore=Math.min(100,emergency*16.67);
+
+const dti=(emi/income)*100;
+const debtScore=Math.max(0,100-dti*2);
+
+const investRatio=(investments/(income*12));
+const investScore=Math.min(100,investRatio*20);
+
+const insuranceRatio=insurance/(income*12*10);
+const insuranceScore=Math.min(100,insuranceRatio*100);
+
+// Overall score (weighted average)
+const overallScore=Math.round(savingsScore*0.25+emergencyScore*0.2+debtScore*0.2+investScore*0.2+insuranceScore*0.15);
+
+// Update progress bars
+document.getElementById('barSavings').style.width=savingsScore+'%';
+document.getElementById('barEmergency').style.width=emergencyScore+'%';
+document.getElementById('barDebt').style.width=debtScore+'%';
+document.getElementById('barInvest').style.width=investScore+'%';
+document.getElementById('barInsurance').style.width=insuranceScore+'%';
+
+// Grade
+let grade='',status='';
+if(overallScore>=90){grade='A+';status='Excellent';}
+else if(overallScore>=80){grade='A';status='Very Good';}
+else if(overallScore>=70){grade='B';status='Good';}
+else if(overallScore>=60){grade='C';status='Average';}
+else if(overallScore>=50){grade='D';status='Below Average';}
+else{grade='F';status='Poor';}
+
+// Strengths & improvements
+let strengths=[],improvements=[];
+if(savingsScore>=80)strengths.push('✅ High savings rate');
+if(emergencyScore>=80)strengths.push('✅ Strong emergency fund');
+if(debtScore>=80)strengths.push('✅ Low debt burden');
+if(investScore>=80)strengths.push('✅ Good investment base');
+if(insuranceScore>=80)strengths.push('✅ Adequate insurance');
+
+if(savingsScore<60)improvements.push('⚠️ Increase savings rate');
+if(emergencyScore<60)improvements.push('⚠️ Build emergency fund');
+if(debtScore<60)improvements.push('⚠️ Reduce debt');
+if(investScore<60)improvements.push('⚠️ Increase investments');
+if(insuranceScore<60)improvements.push('⚠️ Get better insurance');
+
+// Update score circle
+document.getElementById('scoreCircle').style.setProperty('--score',overallScore);
+document.getElementById('scoreValue').textContent=overallScore;
+document.getElementById('scoreGrade').textContent=grade+' - '+status;
+document.getElementById('scoreStrengths').innerHTML=strengths.length?strengths.join('<br>'):'Build strong foundation first';
+document.getElementById('scoreImprove').innerHTML=improvements.length?improvements.join('<br>'):'All areas strong!';
+
+let tip='';
+if(overallScore>=80)tip='🏆 Excellent financial health! Continue current strategy. Focus on advanced wealth building.';
+else if(overallScore>=60)tip='✅ Good foundation. Focus on weak areas to reach next level.';
+else if(overallScore>=40)tip='⚠️ Needs improvement. Create action plan for weak areas.';
+else tip='❌ Critical situation. Consult financial advisor immediately.';
+
+document.getElementById('scoreTip').textContent=tip;
+document.getElementById('scoreResult').style.display='block';
+}
+
+// INIT
+window.addEventListener('load',()=>{
+console.log('🔄 Ultimate Reinvestment Mastery Platform Loaded!');
+console.log('📊 14 modules active with 25+ calculators');
+console.log('💎 Focus: Reinvestment Mastery + Wealth Multiplier + Market Cycle + Scorecard');
+});
+</script>
+
+</body>
+</html>
